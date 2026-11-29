@@ -10,7 +10,6 @@ than four minutes; the report is not a full lecture through all 13 slides.
 - Outline: `slide-outline.md`
 - Narrative/report plan: `narrative_plan.md`
 - Source content: `../content/`
-- Source record: `../references.md`
 
 The deck and report plan must remain aligned with the reviewed Markdown source. The
 final classroom MP4 should be packaged offline in `TeamName_Stage1_StatusReport` and

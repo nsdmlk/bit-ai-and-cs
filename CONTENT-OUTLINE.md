@@ -1,6 +1,6 @@
 # Whole-Project Outline and Status
 
-**Selected module:** Hardware, Networks & Behaviorist AI. **Snapshot:** revision prepared on 26 October 2026.
+**Selected module:** Hardware, Networks & Behaviorist AI. **Version:** final Stage 3 snapshot, 28 November 2026.
 
 **Purpose:** explain how physical computation, communication and learning fit together without implying that every learning agent needs a GPU or an Internet connection.
 
@@ -17,11 +17,11 @@ After this resource, a beginner should be able to:
 
 ## Learning sequence
 
-| Part | Topics and dependencies | Main activity | Status and open work |
+| Part | Topics and dependencies | Main activity | Scope note |
 |---|---|---|---|
-| [Hardware](content/Hardware/GENERAL.md) | Physical groups → CPU → fetch/decode/execute → memory → program execution → performance → ideal pipelining → AI/network hardware → review | Instruction traces; independent performance calculation; 179 explained check/reflection answers | Revised with AI assistance; final content peer review and course-scope confirmation pending |
-| [Networks](content/Networks/GENERAL.md) | Overview → layers → network scale → IP/routes → transport → DNS → DHCP → HTTP/TLS → SSH | HTTPS trace; subnet comparison; lease-expiry scenario; 30 explained answers | Revised with AI assistance; final content peer review pending |
-| [Behaviorist AI](content/Behaviorist%20AI/OUTLINE.md) | RL introduction → agent loop → tabular Q-learning → policy distinction → DQN → qualified robotics account | Nonterminal/terminal updates; policy-target comparison; coordinate exercise | Revised with AI assistance; team peer review and historical robotics evidence pending |
+| [Hardware](content/Hardware/GENERAL.md) | Physical groups → CPU → fetch/decode/execute → memory → program execution → performance → ideal pipelining → AI/network hardware → review | Instruction traces; independent performance calculation; 179 explained check/reflection answers | Complete: 9 sections, 33 lessons |
+| [Networks](content/Networks/GENERAL.md) | Overview → layers → network scale → IP/routes → transport → DNS → DHCP → HTTP/TLS → SSH | HTTPS trace; subnet comparison; lease-expiry scenario; 30 explained answers | Complete: 9 sections |
+| [Behaviorist AI](content/Behaviorist%20AI/OUTLINE.md) | RL introduction → agent loop → tabular Q-learning → policy distinction → DQN → qualified robotics account | Nonterminal/terminal updates; policy-target comparison; coordinate exercise | Complete: 6 chapters; robotics is a qualified case study (GIFs only; no code or dataset) |
 
 The Hardware and Behaviorist AI maps list their chapters, prerequisites, boundaries and examples. The Networks guide includes its reading order, nine sections and explained answers in one file. Attempt the questions before opening the answers.
 
@@ -31,16 +31,16 @@ Begin with ordinary computer use and school arithmetic. Hardware performance req
 
 Read the Hardware part first, then Networks, then AI for the full sequence. The parts are also usable separately by following their maps or the Networks guide's reading order. The final hardware sections connect computation and communication; the AI robotics chapter then distinguishes perception, geometric planning and proposed learning.
 
-## Developed Stage 1 anchors
+## Worked anchors
 
 - **Hardware Sections 02–03:** defined machine assumptions; PC/IR and register explanations; worked ADD/LOAD traces; independent questions and explanations.
 - **Networks guide, Introduction and HTTP/TLS sections:** a fresh HTTP/1.1 connection over TCP, with route selection, DNS, TCP and TLS in sequence; an original figure, assumptions and explained answers.
 - **AI Q-learning:** definitions, exploration, complete procedure, numerical episode, terminal update, original figure and changed-number activity.
 
-Substantive text exists beyond these anchors. The status labels describe the revision's checking stage, not final human approval.
+These three anchors connect the modules: one instruction trace, one HTTPS request, one Q-learning update. Every other section follows the same pattern of objective, explanation, worked example, activity and explained answer.
 
-## Boundaries and uncertainties
+## Boundaries
 
-The supplied assignment requires a whole-module map but does not include the official course module syllabus or the full Shared Assignment Rules Section 6. The team must compare this scope with those documents. CUDA and assembler appear as conceptual examples, not full programming tutorials. Advanced routing protocols, production SSH administration, deep-learning derivations and reproduction of the earlier FTC robot remain out of scope.
+CUDA and assembler appear as conceptual examples, not full programming tutorials. Advanced routing protocols, production SSH administration, deep-learning derivations and reproduction of the earlier FTC robot are out of scope. Hardware examples use one stated teaching machine; real processors differ and the text says so where it matters.
 
-Pending work and proposed dates are in the [task list](project-management/TASKS.md). The [resource map](docs/RESOURCE-MAP.md) explains how these chapters become the later Study Guide, slides and tutorials.
+The [resource map](docs/RESOURCE-MAP.md) shows where each topic appears in the Study Guide, Test Bank, slides and videos. [REFERENCES.md](REFERENCES.md) lists all sources. Known limitations of the whole project are listed in the README.

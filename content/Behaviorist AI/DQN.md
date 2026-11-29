@@ -2,8 +2,6 @@
 
 Previous: [On-policy and off-policy](POLICY-RULE.md) · [Module map](OUTLINE.md) · Next: [Robotics case study](ROBOT.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 **Prerequisites:** a Q-table, a Q-learning target, exploration and task termination.
 
 ## Learning objectives

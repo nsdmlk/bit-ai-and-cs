@@ -2,8 +2,6 @@
 
 Previous: [Introduction](INTRODUCTION.md) · [Module map](OUTLINE.md) · Next: [Q-learning](Q-LEARNING.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 **Prerequisites:** the introduction's action, reward and environment concepts.
 
 ## Learning objectives

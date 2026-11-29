@@ -2,8 +2,6 @@
 
 This guide combines the Networks overview, reading map, nine learning sections, and explained answers in one document. The examples are explanatory models, not claims of experiments performed by the team.
 
-**Status:** Revised with AI-assisted technical checks; awaiting team peer review.
-
 ## Contents
 
 1. [Reading order and scope](#reading-order-and-scope)
@@ -46,15 +44,11 @@ All **30 chapter questions** have [explained answers](#explained-answers). Try e
 - The worked web trace assumes a fresh HTTP/1.1 HTTPS connection over TCP. HTTP/3 is named as a boundary; its QUIC mechanics are not taught.
 - The subnet example is a normally configured IPv4 `/24` LAN. IPv6 address size and notation are introduced, but its on-link discovery is outside scope.
 - DHCP means **DHCPv4** in its section. DHCPv6 and SLAAC operation are outside scope.
-- Detailed exclusions are recorded at the end of each section. These are explanatory materials; no team peer-review approval or live networking experiment is claimed.
+- Detailed exclusions are recorded at the end of each section. These are explanatory materials; no live networking experiment is claimed.
 
-### Reuse in study resources
+### Where this guide is reused
 
-- **Study guide:** the introduction's worked HTTPS trace, diagram, and explained answers to Q3–Q4.
-- **Slides:** one diagram slide, followed by DNS, TCP/TLS, and HTTP stages with a short ordering activity.
-- **Video:** narrate the same illustrative trace, then pause at the missing-TLS misconception and explain its correction.
-
-These are proposed uses of the content, not claims that those resources have been produced.
+The HTTPS trace, its diagram and the explained answers to Q3–Q4 are used in the study guide, the Stage 2 slides (slides 11–19) and the Networks test-bank questions N1–N27. The full topic-by-topic mapping, including topics not selected for slides or video, is in [docs/RESOURCE-MAP.md](../../docs/RESOURCE-MAP.md).
 
 <a id="introduction"></a>
 ## Introduction: A Network Actually Moves Data

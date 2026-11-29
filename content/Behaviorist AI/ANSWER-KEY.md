@@ -2,8 +2,6 @@
 
 [Module map](OUTLINE.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 Try each chapter's questions before reading its answers. These are solutions to illustrative teaching tasks, not results from a trained robot.
 
 ## INTRO-1

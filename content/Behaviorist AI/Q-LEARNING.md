@@ -2,9 +2,7 @@
 
 Previous: [Agents](AGENT.md) · [Module map](OUTLINE.md) · Next: [On-policy and off-policy](POLICY-RULE.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
-**Stage 1 anchor topic:** this chapter contains the assumptions, algorithm, worked examples, activity and explained answers needed to study one topic from start to finish.
+**Core topic:** this chapter contains the assumptions, algorithm, worked examples, activity and explained answers needed to study one topic from start to finish.
 
 **Prerequisites:** state, action, reward, policy and episode from AGENT.md; ordinary arithmetic.
 

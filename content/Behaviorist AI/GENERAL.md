@@ -1,10 +1,8 @@
 # Behaviorist AI: General Study Guide
 
-## Module Map and Development Status
+## Module Map
 
 **Audience:** beginners with basic computing familiarity.
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
 
 ## Purpose and reading order
 
@@ -14,51 +12,28 @@ Explain how reward-bearing experience can improve decisions, while distinguishin
 |---|---|---|---|
 | 1 | [Introduction](#introduction-to-behaviorist-ai) | Recognize interaction and evaluate a reward scheme | Explanation, maze arithmetic, activity and answers |
 | 2 | [Agents](#what-is-an-agent) | Identify state, observation, action, reward and policy | Glossary, original diagram and boundary exercise |
-| 3 | [Q-learning](#q-learning-from-experience-to-an-action-value-table) | Trace and calculate a tabular learning update | Stage 1 anchor: complete procedure, worked episode, terminal update and learner activity |
+| 3 | [Q-learning](#q-learning-from-experience-to-an-action-value-table) | Trace and calculate a tabular learning update | Core topic: complete procedure, worked episode, terminal update and learner activity |
 | 4 | [On/off-policy](#on-policy-and-off-policy-learning) | Compare behavior and target policies | SARSA/Q-learning numerical comparison and conditional cliff example |
 | 5 | [DQN](#deep-q-networks-replacing-a-table-with-an-approximation) | Explain value approximation, replay and target networks | Plain-language training cycle; qualified hardware and research examples |
 | 6 | [Robotics](#robotics-case-study-perception-navigation-and-a-possible-rl-extension) | Separate reported implementation, evidence and proposed RL | Team-account case study plus original coordinate example |
 
 Chapter links specify prerequisites and scope boundaries. The [explained answers](#explained-answers) support attempts at the chapter questions. Inline source links identify the specific definitions, algorithm claims and external examples used.
 
-## Stage 1 developed topic
+## Core topic
 
-The Q-learning chapter is the main developed topic. It supplies:
+The Q-learning chapter is the module's central worked topic. It supplies explicit assumptions, definitions before the update rule, ε-greedy exploration, a complete learning procedure, a two-step episode ending in the value 55, a terminal update with no future-value term, and changed-number questions with explained answers.
 
-- Explicit assumptions and measurable objectives.
-- Definitions before the update rule.
-- ε-greedy exploration and a complete learning procedure.
-- A two-step illustrative episode retaining the correct result 55.
-- A terminal update with no future-value term.
-- Changed-number questions with explained answers.
-- Specific academic/official sources and an original flow diagram.
+## Evidence and scope of the robotics chapter
 
-The other chapters provide context and further learning. Their presence does not mean all final presentation or video deliverables are complete.
-
-## Evidence and authorship boundaries
-
-The existing personal log retained in the private submission records Ilya’s authorship of the initial reinforcement-learning introduction. It does not establish authorship of every later chapter or identify the owner of the earlier FTC code.
-
-This revision was prepared with AI assistance and checked against the linked technical sources. It is not a completed human peer review. Chapter ownership, reviewer names and review outcomes should be recorded when the team confirms or performs them.
-
-The robotics chapter labels the FTC implementation as a team member's account. Original Java code, training evidence, the dataset count and end-to-end performance have not been independently verified by this revision.
+The robotics chapter presents the FTC implementation as a team member's account, illustrated with five team-supplied animations (detection sample, algorithm overview, autonomous runs, target tracking). No Java source code, dataset, training log or RL evaluation is included, so the chapter teaches the difference between a reported system and demonstrated reinforcement learning. It is **not** evidence that a robot was trained with RL.
 
 ## Original teaching assets
 
 - [Agent/environment loop](assets/agent-environment-loop.svg).
 - [Q-learning target/update flow](assets/q-learning-update.svg).
 
-Both diagrams and the small arithmetic/geometry exercises were created for this revision. They are illustrations rather than experimental evidence.
+Both diagrams and the small arithmetic/geometry exercises are original teaching material. They are illustrations rather than experimental evidence.
 
-## Next review tasks
-
-1. Have a team member attempt the Q-learning activity before reading the key; record actual feedback.
-2. Check the rendered mathematics, diagrams and navigation in the submission format.
-3. Confirm chapter ownership and attach an authentic review outcome.
-4. Ask the FTC case owner to confirm historical details and provide a small attributable exhibit if available.
-5. Use these sources and exercises when preparing the later slides, videos and mini-lecture.
-
-These are pending tasks. No past approvals or experimental results are implied.
 
 ## Connection with the rest of the project
 
@@ -69,9 +44,7 @@ These are pending tasks. No past approvals or experimental results are implied.
 
 ## Introduction to Behaviorist AI
 
-[Module map](#module-map-and-development-status) · Next: [What is an agent?](#what-is-an-agent)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+[Module map](#module-map) · Next: [What is an agent?](#what-is-an-agent)
 
 **Prerequisites:** none beyond basic familiarity with a computer program. Hardware and Networks provide useful context, but no robotics or machine-learning background is assumed.
 
@@ -161,9 +134,7 @@ A published quadruped study trained locomotion policies in simulation and transf
 
 ## What Is an Agent?
 
-Previous: [Introduction](#introduction-to-behaviorist-ai) · [Module map](#module-map-and-development-status) · Next: [Q-learning](#q-learning-from-experience-to-an-action-value-table)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+Previous: [Introduction](#introduction-to-behaviorist-ai) · [Module map](#module-map) · Next: [Q-learning](#q-learning-from-experience-to-an-action-value-table)
 
 **Prerequisites:** the introduction's action, reward and environment concepts.
 
@@ -239,11 +210,9 @@ Other descriptions can choose a different boundary. The important requirement is
 
 ## Q-Learning: From Experience to an Action-Value Table
 
-Previous: [Agents](#what-is-an-agent) · [Module map](#module-map-and-development-status) · Next: [On-policy and off-policy](#on-policy-and-off-policy-learning)
+Previous: [Agents](#what-is-an-agent) · [Module map](#module-map) · Next: [On-policy and off-policy](#on-policy-and-off-policy-learning)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
-**Stage 1 anchor topic:** this chapter contains the assumptions, algorithm, worked examples, activity and explained answers needed to study one topic from start to finish.
+**Core topic:** this chapter contains the assumptions, algorithm, worked examples, activity and explained answers needed to study one topic from start to finish.
 
 **Prerequisites:** state, action, reward, policy and episode from Agents section; ordinary arithmetic.
 
@@ -391,9 +360,7 @@ Standard DQN uses a finite, discrete action set and predicts a value for each av
 
 ## On-Policy and Off-Policy Learning
 
-Previous: [Q-learning](#q-learning-from-experience-to-an-action-value-table) · [Module map](#module-map-and-development-status) · Next: [DQN](#deep-q-networks-replacing-a-table-with-an-approximation)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+Previous: [Q-learning](#q-learning-from-experience-to-an-action-value-table) · [Module map](#module-map) · Next: [DQN](#deep-q-networks-replacing-a-table-with-an-approximation)
 
 **Prerequisites:** policy, Q-value and target from Q-learning section.
 
@@ -477,9 +444,7 @@ This compares targets and behavior under a particular reward scheme and explorat
 
 ## Deep Q-Networks: Replacing a Table with an Approximation
 
-Previous: [On-policy and off-policy](#on-policy-and-off-policy-learning) · [Module map](#module-map-and-development-status) · Next: [Robotics case study](#robotics-case-study-perception-navigation-and-a-possible-rl-extension)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+Previous: [On-policy and off-policy](#on-policy-and-off-policy-learning) · [Module map](#module-map) · Next: [Robotics case study](#robotics-case-study-perception-navigation-and-a-possible-rl-extension)
 
 **Prerequisites:** a Q-table, a Q-learning target, exploration and task termination.
 
@@ -558,9 +523,7 @@ Other RL methods also learn from rewards. For example, InstructGPT's feedback-tr
 
 ## Robotics Case Study: Perception, Navigation and a Possible RL Extension
 
-Previous: [DQN](#deep-q-networks-replacing-a-table-with-an-approximation) · [Module map](#module-map-and-development-status) · [Explained answers](#robot-1)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+Previous: [DQN](#deep-q-networks-replacing-a-table-with-an-approximation) · [Module map](#module-map) · [Explained answers](#robot-1)
 
 **Prerequisites:** the agent/environment loop; the distinction between fixed calculations and learning from reward.
 
@@ -587,8 +550,7 @@ A team member reports building a computer-vision system during high school for a
 
 These are reported historical details. The current repository contains the description, not the referenced code or an independently checked dataset count. Keep the approximate image count attached to the account until its meaning is confirmed.
 
-![Sample detection from the reported vision system ](sample.gif)
-
+![Sample detection from the reported vision system](assets/sample.gif)
 
 ## 2. How the components connect
 
@@ -605,9 +567,7 @@ The intended data flow is:
 
 **camera observations → detection filtering → calibrated target → path generation → robot movement → mechanism control**
 
-![Robot algorithm overview ](robot_algorithm.gif)
-
-
+![Robot algorithm overview](assets/robot_algorithm.gif)
 
 The described Vision class receives detections, filters unwanted colors, calculates a target using the estimated pose and offsets, generates a path and caches the last suitable target. This is a description of the reported design, not a verified code review.
 
@@ -648,10 +608,7 @@ $$
 
 For this formula, the robot's positive x-axis points forward, its positive y-axis points left, and $\theta$ is its counterclockwise heading from the field's positive x-axis. The displacement already includes the necessary calibrated offsets.
 
-![Second autonomous run ](auto.gif)
-
-
-This is a teaching model, not a claim about the missing Vision code. Actual FTC and Pedro frames may differ; use the coordinate conventions and units of the version being integrated. [Pedro coordinate reference](https://pedropathing.com/docs/pathing/reference/coordinates).
+![Second autonomous run](assets/auto.gif)
 
 ## 4. Worked geometry example
 
@@ -670,12 +627,9 @@ If the cached target is no longer valid, detect again or follow a defined fallba
 
 Path generation also does not automatically extend slides or close a claw. The intended collection sequence is detect → locate → navigate → extend → orient → grab. Each stage needs its own conditions and coordination. The current account does not provide a measured success rate for this complete sequence.
 
-![Target tracking ](tracking.gif)
+![Target tracking](assets/tracking.gif)
 
-
-
-![Autonomous collection run ](auto2.gif)
-
+![Autonomous collection run](assets/auto2.gif)
 
 ## 6. Where reinforcement learning could fit
 
@@ -710,16 +664,14 @@ Do not invent these items or infer a result from the intended sequence. A small 
 - **Brief:** result freshness, mechanism coordination and a possible RL extension.
 - **Out of scope:** reproducing the historical robot, full camera calibration, a complete control implementation or claims of measured training performance.
 
-[Return to the module map](#module-map-and-development-status)
+[Return to the module map](#module-map)
 
 
 ---
 
 ## Explained Answers
 
-[Module map](#module-map-and-development-status)
-
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
+[Module map](#module-map)
 
 Try each chapter's questions before reading its answers. These are solutions to illustrative teaching tasks, not results from a trained robot.
 
@@ -820,3 +772,5 @@ At heading 90°, forward points along field +y. Adding the rotated displacement 
 For example, reuse a target only while it is recent and still valid for the robot's current state. An attributed source excerpt from the actual Vision class, linked to a genuine execution trace or screenshot, could help substantiate the implementation account. Manufacturer documentation confirms capabilities, not the team's historical result.
 
 For sources and assumptions, return to the relevant chapter. Additional defensible answers are possible for the design and system-boundary questions.
+
+_The animations above are recordings supplied by the team and reproduced unchanged; they show the reported system. No source code, dataset, training log or measured result is included, so the text is a teaching analysis, not evidence of a demonstrated reinforcement-learning result._

@@ -20,3 +20,7 @@ The 35 remote Hardware image insertions and 20 unused raster files from the base
 | `content/Behaviorist AI/assets/q-learning-update.svg` | Behaviorist AI original diagram |
 | `content/Behaviorist AI/assets/agent-environment-loop.svg` | Behaviorist AI original diagram |
 | `content/Networks/assets/https-request-flow.svg` | Networks guide, Introduction section; original HTTPS request-flow diagram |
+
+## Robotics animations
+
+Five GIFs in `content/Behaviorist AI/assets/` (`sample.gif`, `robot_algorithm.gif`, `auto.gif`, `auto2.gif`, `tracking.gif`) are team-supplied recordings of the reported FTC robot, copied unchanged from the repository. They illustrate the reported system only. No source code, dataset, execution trace or measured result is included, so they are not evidence of demonstrated reinforcement learning.

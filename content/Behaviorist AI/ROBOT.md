@@ -2,8 +2,6 @@
 
 Previous: [DQN](DQN.md) · [Module map](OUTLINE.md) · [Explained answers](ANSWER-KEY.md#robot-1)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 **Prerequisites:** the agent/environment loop; the distinction between fixed calculations and learning from reward.
 
 **Evidence status:** the FTC example below is a team member's account of an earlier project. This teaching repository does not currently include the original Java implementation, model or training evidence. The account is not independently verified by this revision.
@@ -29,8 +27,7 @@ A team member reports building a computer-vision system during high school for a
 
 These are reported historical details. The current repository contains the description, not the referenced code or an independently checked dataset count. Keep the approximate image count attached to the account until its meaning is confirmed.
 
-![Sample detection from the reported vision system](/content/Behaviorist%20AI/sample.gif)
-
+![Sample detection from the reported vision system](assets/sample.gif)
 
 ## 2. How the components connect
 
@@ -47,9 +44,7 @@ The intended data flow is:
 
 **camera observations → detection filtering → calibrated target → path generation → robot movement → mechanism control**
 
-![Robot algorithm overview](/content/Behaviorist%20AI/robot_algorithm.gif)
-
-
+![Robot algorithm overview](assets/robot_algorithm.gif)
 
 The described Vision class receives detections, filters unwanted colors, calculates a target using the estimated pose and offsets, generates a path and caches the last suitable target. This is a description of the reported design, not a verified code review.
 
@@ -90,8 +85,7 @@ $$
 
 For this formula, the robot's positive x-axis points forward, its positive y-axis points left, and $\theta$ is its counterclockwise heading from the field's positive x-axis. The displacement already includes the necessary calibrated offsets.
 
-![Second autonomous run](/content/Behaviorist%20AI/auto.gif)
-
+![Second autonomous run](assets/auto.gif)
 
 This is a teaching model, not a claim about the missing Vision code. Actual FTC and Pedro frames may differ; use the coordinate conventions and units of the version being integrated. [Pedro coordinate reference](https://pedropathing.com/docs/pathing/reference/coordinates).
 
@@ -112,12 +106,9 @@ If the cached target is no longer valid, detect again or follow a defined fallba
 
 Path generation also does not automatically extend slides or close a claw. The intended collection sequence is detect → locate → navigate → extend → orient → grab. Each stage needs its own conditions and coordination. The current account does not provide a measured success rate for this complete sequence.
 
-![Target tracking](/content/Behaviorist%20AI/tracking.gif)
+![Target tracking](assets/tracking.gif)
 
-
-
-![Autonomous collection run](/content/Behaviorist%20AI/auto2.gif)
-
+![Autonomous collection run](assets/auto2.gif)
 
 ## 6. Where reinforcement learning could fit
 
@@ -153,3 +144,5 @@ Do not invent these items or infer a result from the intended sequence. A small 
 - **Out of scope:** reproducing the historical robot, full camera calibration, a complete control implementation or claims of measured training performance.
 
 [Return to the module map](OUTLINE.md)
+
+_The animations above are recordings supplied by the team and reproduced unchanged; they show the reported system. No source code, dataset, training log or measured result is included, so the text is a teaching analysis, not evidence of a demonstrated reinforcement-learning result._

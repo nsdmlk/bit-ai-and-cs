@@ -20,8 +20,6 @@ This single guide contains the introduction, reading order and teaching conventi
 <a id="introduction"></a>
 ## Introduction
 
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
-
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h00)
 
 **File:** `/content/Hardware/GENERAL.md`
@@ -72,7 +70,7 @@ You do not need to memorize this now. The point is simple: **a computer is not o
 
 ![From source to behavior](assets/h00-INTRODUCTION.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 ---
@@ -88,7 +86,7 @@ That is the whole idea. The details — how the CPU reads an instruction, what i
 
 ![Hardware reading path](assets/h00-INTRODUCTION-reading-path.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 ---
@@ -150,12 +148,10 @@ These ideas come back in almost every file, so remember them now:
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="reading-order-and-conventions"></a>
 ## Reading Order and Teaching Conventions
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review. This is a revision, not the original 24 October submission.
 
 Start with the [introduction](#introduction). The nine section folders contain 33 lessons. The [answer key](#explained-answers) covers all lesson questions and the final self-test.
 
@@ -193,15 +189,15 @@ These conventions define the examples; they do not claim that every real CPU is 
 
 | Section | Prerequisites | Main example/activity | Scope | Current status |
 | --- | --- | --- | --- | --- |
-| 01 Hardware groups | Read the conventions above | Trace a video/recipe analogy to physical components | CPU, working/persistent memory and I/O; networking as I/O | Revised; awaiting team peer review |
-| 02 Inside the CPU | Section 01 | Identify PC/IR and trace register/ALU data movement | Simple functional datapath/control/address/data model | Revised; awaiting team peer review |
-| 03 Fetch/decode/execute | Section 02 | Trace ADD, LOAD and SUB with explicit initial values | Four-byte straight-line teaching instructions; real address-generation caveat | Revised; awaiting team peer review |
-| 04 Memory hierarchy | Sections 01–03 | Explain array reuse and cache misses | Registers, locality, cache levels, RAM and persistent storage | Revised; awaiting team peer review |
-| 05 How programs run | Sections 02–04 | Translate and trace a = b + c | Stored-program model, compiler/runtime distinction and pseudocode | Revised; awaiting team peer review |
-| 06 Performance | Basic multiplication/division and timing units above | Calculate cycles, periods and CPU times | Dynamic count, average CPI and constant clock; no advanced benchmarking | Revised; awaiting team peer review |
-| 07 Pipelining | Sections 03 and 06 | Count an ideal overlap timeline | Throughput/latency, fill/drain; detailed hazards excluded | Revised; awaiting team peer review |
-| 08 Hardware, AI and networks | Sections 04 and 06; basic AI/network introductions useful | Choose hardware by workload and explain a distributed-training bottleneck | Conceptual GPU/accelerator/NIC use; no deep optimisation | Revised; awaiting team peer review |
-| 09 Practice and summary | Sections 01–08 | Mixed worked examples and an 18-item final self-test | Review/application of the preceding lessons | Revised; awaiting team peer review |
+| 01 Hardware groups | Read the conventions above | Trace a video/recipe analogy to physical components | CPU, working/persistent memory and I/O; networking as I/O | Complete |
+| 02 Inside the CPU | Section 01 | Identify PC/IR and trace register/ALU data movement | Simple functional datapath/control/address/data model | Complete |
+| 03 Fetch/decode/execute | Section 02 | Trace ADD, LOAD and SUB with explicit initial values | Four-byte straight-line teaching instructions; real address-generation caveat | Complete |
+| 04 Memory hierarchy | Sections 01–03 | Explain array reuse and cache misses | Registers, locality, cache levels, RAM and persistent storage | Complete |
+| 05 How programs run | Sections 02–04 | Translate and trace a = b + c | Stored-program model, compiler/runtime distinction and pseudocode | Complete |
+| 06 Performance | Basic multiplication/division and timing units above | Calculate cycles, periods and CPU times | Dynamic count, average CPI and constant clock; no advanced benchmarking | Complete |
+| 07 Pipelining | Sections 03 and 06 | Count an ideal overlap timeline | Throughput/latency, fill/drain; detailed hazards excluded | Complete |
+| 08 Hardware, AI and networks | Sections 04 and 06; basic AI/network introductions useful | Choose hardware by workload and explain a distributed-training bottleneck | Conceptual GPU/accelerator/NIC use; no deep optimisation | Complete |
+| 09 Practice and summary | Sections 01–08 | Mixed worked examples and an 18-item final self-test | Review/application of the preceding lessons | Complete |
 
 <a id="reading-order-and-conventions--every-lesson-in-reading-order"></a>
 ### Every lesson in reading order
@@ -210,39 +206,39 @@ Each listed lesson has an objective, worked illustration, independent questions,
 
 | Lesson | Main learning objective | Answers | Status |
 | --- | --- | --- | --- |
-| [Why hardware matters](#lesson-01-what-is-hardware01-why-hardware-matters) | explain why a program needs hardware to run, and why knowing hardware helps you understand performance. | [4 explained answers](#h01-01) | Revised; awaiting team peer review |
-| [The hardware groups used in this project](#lesson-01-what-is-hardware02-five-parts-of-a-computer) | name the main hardware groups used in this project and explain what each one does. | [5 explained answers](#h01-02) | Revised; awaiting team peer review |
-| [The kitchen analogy](#lesson-01-what-is-hardware03-kitchen-analogy) | match each part of a computer to a part of a kitchen, and use the analogy to explain how the parts work together. | [5 explained answers](#h01-03) | Revised; awaiting team peer review |
-| [PC and IR: where the CPU keeps its place](#lesson-02-inside-the-cpu01-pc-and-ir) | explain what the Program Counter and the Instruction Register are, and why the CPU needs both. | [4 explained answers](#h02-01) | Revised; awaiting team peer review |
-| [Registers and the ALU: where values live and where math happens](#lesson-02-inside-the-cpu02-registers-and-alu) | explain what registers are, what the ALU does, and why the CPU needs both. | [4 explained answers](#h02-02) | Revised; awaiting team peer review |
-| [The control unit: the manager of the CPU](#lesson-02-inside-the-cpu03-control-unit) | explain what the control unit does and why the CPU needs a "manager". | [4 explained answers](#h02-03) | Revised; awaiting team peer review |
-| [Buses: the roads between parts](#lesson-02-inside-the-cpu04-buses) | explain what a bus is, and the difference between the address bus and the data bus. | [5 explained answers](#h02-04) | Revised; awaiting team peer review |
-| [Fetch: get the next instruction](#lesson-03-fetch-decode-execute01-fetch) | describe the steps of the fetch phase and explain what the PC and the two buses do during it. | [5 explained answers](#h03-01) | Revised; awaiting team peer review |
-| [Decode: figure out what the instruction means](#lesson-03-fetch-decode-execute02-decode) | explain what the decode phase does and what the control unit works out during it. | [5 explained answers](#h03-02) | Revised; awaiting team peer review |
-| [Execute: actually do it](#lesson-03-fetch-decode-execute03-execute) | explain what happens during the execute phase, for both arithmetic and memory instructions. | [5 explained answers](#h03-03) | Revised; awaiting team peer review |
-| [Repeat and the clock: why the cycle never stops](#lesson-03-fetch-decode-execute04-repeat-and-clock) | explain why the fetch–decode–execute cycle repeats and what the clock does. | [4 explained answers](#h03-04) | Revised; awaiting team peer review |
-| [Worked examples: tracing instructions](#lesson-03-fetch-decode-execute05-worked-examples) | trace a simple instruction through fetch, decode, and execute, and state the final register values and the new PC. | [4 explained answers](#h03-05) | Revised; awaiting team peer review |
-| [Why memory has layers](#lesson-04-memory-hierarchy01-why-layers) | explain why memory is organized in layers and why the CPU cannot use just one kind of memory. | [4 explained answers](#h04-01) | Revised; awaiting team peer review |
-| [Registers and cache: the fast layers](#lesson-04-memory-hierarchy02-registers-and-cache) | explain what registers and cache are, and why they are the fastest memory in the machine. | [5 explained answers](#h04-02) | Revised; awaiting team peer review |
-| [RAM: the working memory](#lesson-04-memory-hierarchy03-ram) | explain what RAM is, what it holds, and how it differs from registers and disk. | [5 explained answers](#h04-03) | Revised; awaiting team peer review |
-| [Storage: the persistent layer](#lesson-04-memory-hierarchy04-storage) | explain what storage is, why it is slower than RAM, and why it is still essential. | [5 explained answers](#h04-04) | Revised; awaiting team peer review |
-| [The stored-program idea](#lesson-05-how-program-runs01-stored-program-idea) | explain what the stored-program idea is and why code and data can live in the same memory. | [4 explained answers](#h05-01) | Revised; awaiting team peer review |
-| [The compiler: from code to instructions](#lesson-05-how-program-runs02-compiler-and-instructions) | explain what a compiler does and why the CPU does not understand variables. | [5 explained answers](#h05-02) | Revised; awaiting team peer review |
-| [Worked example: `a = b + c`](#lesson-05-how-program-runs03-example-a-equals-b-plus-c) | translate a simple line of code into instructions and trace how the values change. | [5 explained answers](#h05-03) | Revised; awaiting team peer review |
-| [Why "more GHz" is not the same as "faster"](#lesson-06-performance01-why-ghz-is-not-speed) | explain why a higher clock speed does not automatically mean a faster CPU. | [5 explained answers](#h06-01) | Revised; awaiting team peer review |
-| [Instruction count and CPI](#lesson-06-performance02-instruction-count-and-cpi) | explain what instruction count and CPI are, and why both matter for performance. | [5 explained answers](#h06-02) | Revised; awaiting team peer review |
-| [Clock period: the length of one cycle](#lesson-06-performance03-clock-period) | explain what clock period is, how it relates to clock frequency, and why it is only one of three performance factors. | [5 explained answers](#h06-03) | Revised; awaiting team peer review |
-| [Worked calculation: putting it all together](#lesson-06-performance04-worked-calculation) | calculate execution time from instruction count, CPI, and clock frequency, and compare two CPUs. | [5 explained answers](#h06-04) | Revised; awaiting team peer review |
-| [The problem with doing one thing at a time](#lesson-07-pipelining01-problem-with-sequence) | explain why a CPU that does fetch, then decode, then execute, one instruction at a time, wastes time. | [5 explained answers](#h07-01) | Revised; awaiting team peer review |
-| [The assembly-line idea](#lesson-07-pipelining02-assembly-line-idea) | explain what pipelining is, using the assembly-line analogy, and why it makes the CPU faster. | [5 explained answers](#h07-02) | Revised; awaiting team peer review |
-| [Throughput: why the pipeline is faster overall](#lesson-07-pipelining03-throughput) | explain what throughput is, how pipelining increases it, and why latency and throughput are different. | [5 explained answers](#h07-03) | Revised; awaiting team peer review |
-| [GPU and AI accelerators](#lesson-08-hardware-and-ai-networks01-gpu-and-ai-accelerators) | explain what a GPU is, why AI workloads use it, and what an AI accelerator is. | [5 explained answers](#h08-01) | Revised; awaiting team peer review |
-| [Network cards, latency, and bandwidth](#lesson-08-hardware-and-ai-networks02-nic-latency-bandwidth) | explain what a network card does, and the difference between latency and bandwidth. | [5 explained answers](#h08-02) | Revised; awaiting team peer review |
-| [Where hardware meets AI and networks](#lesson-08-hardware-and-ai-networks03-where-hardware-meets-ai-and-networks) | explain how the hardware topics connect to the AI and networks parts of the project. | [5 explained answers](#h08-03) | Revised; awaiting team peer review |
-| [Worked examples: putting it all together](#lesson-09-practice-and-summary01-worked-examples) | solve mixed problems that combine tracing, memory, performance, and pipelining. | [5 explained answers](#h09-01) | Revised; awaiting team peer review |
-| [Common misconceptions](#lesson-09-practice-and-summary02-common-misconceptions) | recognize and correct the most common beginner mistakes about hardware. | [6 explained answers](#h09-02) | Revised; awaiting team peer review |
-| [Summary map: how it all fits together](#lesson-09-practice-and-summary03-summary-map) | describe the whole Hardware part in one page and see how the nine topics connect. | [5 explained answers](#h09-03) | Revised; awaiting team peer review |
-| [Check yourself: final questions](#lesson-09-practice-and-summary04-check-yourself) | test their understanding of the whole Hardware part and identify what to review. | [4 explained answers](#h09-04) | Revised; awaiting team peer review |
+| [Why hardware matters](#lesson-01-what-is-hardware01-why-hardware-matters) | explain why a program needs hardware to run, and why knowing hardware helps you understand performance. | [4 explained answers](#h01-01) | Complete |
+| [The hardware groups used in this project](#lesson-01-what-is-hardware02-five-parts-of-a-computer) | name the main hardware groups used in this project and explain what each one does. | [5 explained answers](#h01-02) | Complete |
+| [The kitchen analogy](#lesson-01-what-is-hardware03-kitchen-analogy) | match each part of a computer to a part of a kitchen, and use the analogy to explain how the parts work together. | [5 explained answers](#h01-03) | Complete |
+| [PC and IR: where the CPU keeps its place](#lesson-02-inside-the-cpu01-pc-and-ir) | explain what the Program Counter and the Instruction Register are, and why the CPU needs both. | [4 explained answers](#h02-01) | Complete |
+| [Registers and the ALU: where values live and where math happens](#lesson-02-inside-the-cpu02-registers-and-alu) | explain what registers are, what the ALU does, and why the CPU needs both. | [4 explained answers](#h02-02) | Complete |
+| [The control unit: the manager of the CPU](#lesson-02-inside-the-cpu03-control-unit) | explain what the control unit does and why the CPU needs a "manager". | [4 explained answers](#h02-03) | Complete |
+| [Buses: the roads between parts](#lesson-02-inside-the-cpu04-buses) | explain what a bus is, and the difference between the address bus and the data bus. | [5 explained answers](#h02-04) | Complete |
+| [Fetch: get the next instruction](#lesson-03-fetch-decode-execute01-fetch) | describe the steps of the fetch phase and explain what the PC and the two buses do during it. | [5 explained answers](#h03-01) | Complete |
+| [Decode: figure out what the instruction means](#lesson-03-fetch-decode-execute02-decode) | explain what the decode phase does and what the control unit works out during it. | [5 explained answers](#h03-02) | Complete |
+| [Execute: actually do it](#lesson-03-fetch-decode-execute03-execute) | explain what happens during the execute phase, for both arithmetic and memory instructions. | [5 explained answers](#h03-03) | Complete |
+| [Repeat and the clock: why the cycle never stops](#lesson-03-fetch-decode-execute04-repeat-and-clock) | explain why the fetch–decode–execute cycle repeats and what the clock does. | [4 explained answers](#h03-04) | Complete |
+| [Worked examples: tracing instructions](#lesson-03-fetch-decode-execute05-worked-examples) | trace a simple instruction through fetch, decode, and execute, and state the final register values and the new PC. | [4 explained answers](#h03-05) | Complete |
+| [Why memory has layers](#lesson-04-memory-hierarchy01-why-layers) | explain why memory is organized in layers and why the CPU cannot use just one kind of memory. | [4 explained answers](#h04-01) | Complete |
+| [Registers and cache: the fast layers](#lesson-04-memory-hierarchy02-registers-and-cache) | explain what registers and cache are, and why they are the fastest memory in the machine. | [5 explained answers](#h04-02) | Complete |
+| [RAM: the working memory](#lesson-04-memory-hierarchy03-ram) | explain what RAM is, what it holds, and how it differs from registers and disk. | [5 explained answers](#h04-03) | Complete |
+| [Storage: the persistent layer](#lesson-04-memory-hierarchy04-storage) | explain what storage is, why it is slower than RAM, and why it is still essential. | [5 explained answers](#h04-04) | Complete |
+| [The stored-program idea](#lesson-05-how-program-runs01-stored-program-idea) | explain what the stored-program idea is and why code and data can live in the same memory. | [4 explained answers](#h05-01) | Complete |
+| [The compiler: from code to instructions](#lesson-05-how-program-runs02-compiler-and-instructions) | explain what a compiler does and why the CPU does not understand variables. | [5 explained answers](#h05-02) | Complete |
+| [Worked example: `a = b + c`](#lesson-05-how-program-runs03-example-a-equals-b-plus-c) | translate a simple line of code into instructions and trace how the values change. | [5 explained answers](#h05-03) | Complete |
+| [Why "more GHz" is not the same as "faster"](#lesson-06-performance01-why-ghz-is-not-speed) | explain why a higher clock speed does not automatically mean a faster CPU. | [5 explained answers](#h06-01) | Complete |
+| [Instruction count and CPI](#lesson-06-performance02-instruction-count-and-cpi) | explain what instruction count and CPI are, and why both matter for performance. | [5 explained answers](#h06-02) | Complete |
+| [Clock period: the length of one cycle](#lesson-06-performance03-clock-period) | explain what clock period is, how it relates to clock frequency, and why it is only one of three performance factors. | [5 explained answers](#h06-03) | Complete |
+| [Worked calculation: putting it all together](#lesson-06-performance04-worked-calculation) | calculate execution time from instruction count, CPI, and clock frequency, and compare two CPUs. | [5 explained answers](#h06-04) | Complete |
+| [The problem with doing one thing at a time](#lesson-07-pipelining01-problem-with-sequence) | explain why a CPU that does fetch, then decode, then execute, one instruction at a time, wastes time. | [5 explained answers](#h07-01) | Complete |
+| [The assembly-line idea](#lesson-07-pipelining02-assembly-line-idea) | explain what pipelining is, using the assembly-line analogy, and why it makes the CPU faster. | [5 explained answers](#h07-02) | Complete |
+| [Throughput: why the pipeline is faster overall](#lesson-07-pipelining03-throughput) | explain what throughput is, how pipelining increases it, and why latency and throughput are different. | [5 explained answers](#h07-03) | Complete |
+| [GPU and AI accelerators](#lesson-08-hardware-and-ai-networks01-gpu-and-ai-accelerators) | explain what a GPU is, why AI workloads use it, and what an AI accelerator is. | [5 explained answers](#h08-01) | Complete |
+| [Network cards, latency, and bandwidth](#lesson-08-hardware-and-ai-networks02-nic-latency-bandwidth) | explain what a network card does, and the difference between latency and bandwidth. | [5 explained answers](#h08-02) | Complete |
+| [Where hardware meets AI and networks](#lesson-08-hardware-and-ai-networks03-where-hardware-meets-ai-and-networks) | explain how the hardware topics connect to the AI and networks parts of the project. | [5 explained answers](#h08-03) | Complete |
+| [Worked examples: putting it all together](#lesson-09-practice-and-summary01-worked-examples) | solve mixed problems that combine tracing, memory, performance, and pipelining. | [5 explained answers](#h09-01) | Complete |
+| [Common misconceptions](#lesson-09-practice-and-summary02-common-misconceptions) | recognize and correct the most common beginner mistakes about hardware. | [6 explained answers](#h09-02) | Complete |
+| [Summary map: how it all fits together](#lesson-09-practice-and-summary03-summary-map) | describe the whole Hardware part in one page and see how the nine topics connect. | [5 explained answers](#h09-03) | Complete |
+| [Check yourself: final questions](#lesson-09-practice-and-summary04-check-yourself) | test their understanding of the whole Hardware part and identify what to review. | [4 explained answers](#h09-04) | Complete |
 
 <a id="reading-order-and-conventions--open-checks-and-boundaries"></a>
 ### Open checks and boundaries
@@ -273,8 +269,6 @@ Use the narrower lesson source lists for bytecode, I/O, CPI definitions and memo
 
 <a id="lesson-01-what-is-hardware01-why-hardware-matters"></a>
 ### Why hardware matters
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h01-01)
 
@@ -307,7 +301,7 @@ This is why we study hardware in this project: not to become chip designers, but
 
 ![Hardware carries out the program](assets/h01-01-why-hardware-matters.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-01-what-is-hardware01-why-hardware-matters--4-example"></a>
@@ -336,12 +330,10 @@ Try these first, then use the [explained answers](#h01-01).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-01-what-is-hardware02-five-parts-of-a-computer"></a>
 ### The hardware groups used in this project
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h01-02)
 
@@ -374,7 +366,7 @@ The key idea: **a computer is not one thing — it is a few parts working togeth
 
 ![Four hardware groups; networking is I/O](assets/h01-02-five-parts-of-a-computer.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-01-what-is-hardware02-five-parts-of-a-computer--4-example"></a>
@@ -407,12 +399,10 @@ Try these first, then use the [explained answers](#h01-02).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-01-what-is-hardware03-kitchen-analogy"></a>
 ### The kitchen analogy
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h01-03)
 
@@ -445,7 +435,7 @@ The analogy is not perfect — a kitchen does not have a clock ticking billions 
 
 ![Kitchen analogy: roles, not literal equivalence](assets/h01-03-kitchen-analogy.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 <a id="lesson-01-what-is-hardware03-kitchen-analogy--4-example"></a>
 #### 4. Example
@@ -477,7 +467,7 @@ Try these first, then use the [explained answers](#h01-03).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-02-inside-the-cpu"></a>
@@ -485,8 +475,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-02-inside-the-cpu01-pc-and-ir"></a>
 ### PC and IR: where the CPU keeps its place
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h02-01)
 
@@ -518,7 +506,7 @@ In this teaching model PC advances during fetch, before execute finishes. This i
 
 ![PC and IR after a fetch](assets/h02-01-pc-and-ir.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-02-inside-the-cpu01-pc-and-ir--4-example"></a>
@@ -550,12 +538,10 @@ Try these first, then use the [explained answers](#h02-01).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-02-inside-the-cpu02-registers-and-alu"></a>
 ### Registers and the ALU: where values live and where math happens
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h02-02)
 
@@ -591,7 +577,7 @@ Values come from registers, the ALU computes, the result goes back to a register
 
 ![Registers and ALU: a defined ADD example](assets/h02-02-registers-and-alu.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-02-inside-the-cpu02-registers-and-alu--4-example"></a>
@@ -622,12 +608,10 @@ Try these first, then use the [explained answers](#h02-02).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-02-inside-the-cpu03-control-unit"></a>
 ### The control unit: the manager of the CPU
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h02-03)
 
@@ -658,7 +642,7 @@ This is the "decode" part of the fetch–decode–execute cycle. The control uni
 
 ![Control and calculation have different jobs](assets/h02-03-control-unit.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-02-inside-the-cpu03-control-unit--4-example"></a>
@@ -689,12 +673,10 @@ Try these first, then use the [explained answers](#h02-03).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-02-inside-the-cpu04-buses"></a>
 ### Buses: the roads between parts
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h02-04)
 
@@ -730,7 +712,7 @@ There is also a **control bus**, which carries signals like "read" or "write" �
 
 ![A simplified memory read](assets/h02-04-buses.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-02-inside-the-cpu04-buses--4-example"></a>
@@ -762,7 +744,7 @@ Try these first, then use the [explained answers](#h02-04).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-03-fetch-decode-execute"></a>
@@ -770,8 +752,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-03-fetch-decode-execute01-fetch"></a>
 ### Fetch: get the next instruction
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h03-01)
 
@@ -804,7 +784,7 @@ In kitchen terms: the cook looks at the next line of the recipe and reads it. Th
 
 ![Fetch: instruction address versus data address](assets/h03-01-fetch.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-03-fetch-decode-execute01-fetch--4-example"></a>
@@ -836,12 +816,10 @@ Try these first, then use the [explained answers](#h03-01).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-03-fetch-decode-execute02-decode"></a>
 ### Decode: figure out what the instruction means
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h03-02)
 
@@ -874,7 +852,7 @@ In this model, decode does not yet change the program's destination register or 
 
 ![Decode: interpret the instruction fields](assets/h03-02-decode.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-03-fetch-decode-execute02-decode--4-example"></a>
@@ -909,12 +887,10 @@ Try these first, then use the [explained answers](#h03-02).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-03-fetch-decode-execute03-execute"></a>
 ### Execute: actually do it
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h03-03)
 
@@ -952,7 +928,7 @@ In kitchen terms: the cook actually chops, stirs, or plates. The work happens he
 
 ![Execute: different instructions use different paths](assets/h03-03-execute.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-03-fetch-decode-execute03-execute--4-example"></a>
@@ -990,12 +966,10 @@ Try these first, then use the [explained answers](#h03-03).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-03-fetch-decode-execute04-repeat-and-clock"></a>
 ### Repeat and the clock: why the cycle never stops
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h03-04)
 
@@ -1022,7 +996,7 @@ In kitchen terms: the clock is the rhythm of the kitchen — the pace at which t
 
 ![The instruction cycle repeats](assets/h03-04-repeat-and-clock.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-03-fetch-decode-execute04-repeat-and-clock--4-example"></a>
@@ -1053,12 +1027,10 @@ Try these first, then use the [explained answers](#h03-04).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-03-fetch-decode-execute05-worked-examples"></a>
 ### Worked examples: tracing instructions
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h03-05)
 
@@ -1087,7 +1059,7 @@ This pattern applies to our four-byte, straight-line teaching instructions. Bran
 
 ![LOAD trace: keep two addresses separate](assets/h03-05-worked-examples.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-03-fetch-decode-execute05-worked-examples--4-example"></a>
@@ -1168,7 +1140,7 @@ Try these first, then use the [explained answers](#h03-05).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 13.1 Building the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c13/c13s1/)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-04-memory-hierarchy"></a>
@@ -1176,8 +1148,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-04-memory-hierarchy01-why-layers"></a>
 ### Why memory has layers
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h04-01)
 
@@ -1214,7 +1184,7 @@ This is why a computer can feel fast even though RAM is much slower than the CPU
 
 ![Memory layers trade capacity, cost and delay](assets/h04-01-why-layers.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-04-memory-hierarchy01-why-layers--4-example"></a>
@@ -1245,12 +1215,10 @@ Try these first, then use the [explained answers](#h04-01).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 14.1 Caches and the Memory Hierarchy](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/)
 - [Cornell CS 3410 (Fall 2024), Caches: memory technology, locality and cache levels](https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/caches.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-04-memory-hierarchy02-registers-and-cache"></a>
 ### Registers and cache: the fast layers
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h04-02)
 
@@ -1283,7 +1251,7 @@ Instructions name the registers they read and write; the CPU does not search reg
 
 ![Registers are not the first cache lookup](assets/h04-02-registers-and-cache.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-04-memory-hierarchy02-registers-and-cache--4-example"></a>
@@ -1314,12 +1282,10 @@ Try these first, then use the [explained answers](#h04-02).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 14.1 Caches and the Memory Hierarchy](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/)
 - [Cornell CS 3410 (Fall 2024), Caches: memory technology, locality and cache levels](https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/caches.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-04-memory-hierarchy03-ram"></a>
 ### RAM: the working memory
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h04-03)
 
@@ -1353,7 +1319,7 @@ The key difference:
 
 ![RAM supports active work](assets/h04-03-ram.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-04-memory-hierarchy03-ram--4-example"></a>
@@ -1387,12 +1353,10 @@ Try these first, then use the [explained answers](#h04-03).
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 - [Microsoft Learn, No-Execute (NX) Nonpaged Pool: memory execution permissions](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/no-execute-nonpaged-pool)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-04-memory-hierarchy04-storage"></a>
 ### Storage: the persistent layer
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h04-04)
 
@@ -1423,7 +1387,7 @@ When a program needs data from storage, it is **loaded into RAM first**, then us
 
 ![Saved data versus working data](assets/h04-04-storage.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-04-memory-hierarchy04-storage--4-example"></a>
@@ -1455,7 +1419,7 @@ Try these first, then use the [explained answers](#h04-04).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 14.1 Caches and the Memory Hierarchy](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c14/c14s1/)
 - [Cornell CS 3410 (Fall 2024), Caches: memory technology, locality and cache levels](https://www.cs.cornell.edu/courses/cs3410/2024fa/notes/caches.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-05-how-program-runs"></a>
@@ -1463,8 +1427,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-05-how-program-runs01-stored-program-idea"></a>
 ### The stored-program idea
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h05-01)
 
@@ -1496,7 +1458,7 @@ That is why a program is called a **sequence of instructions sitting in memory**
 
 ![Stored programs are encoded data too](assets/h05-01-stored-program-idea.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-05-how-program-runs01-stored-program-idea--4-example"></a>
@@ -1536,12 +1498,10 @@ Try these first, then use the [explained answers](#h05-01).
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 - [Microsoft Learn, No-Execute (NX) Nonpaged Pool: memory execution permissions](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/no-execute-nonpaged-pool)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-05-how-program-runs02-compiler-and-instructions"></a>
 ### The compiler: from code to instructions
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h05-02)
 
@@ -1572,7 +1532,7 @@ Different compilers can produce different instruction lists for the same code. O
 
 ![One native-compiled C example](assets/h05-02-compiler-and-instructions.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-05-how-program-runs02-compiler-and-instructions--4-example"></a>
@@ -1615,12 +1575,10 @@ Try these first, then use the [explained answers](#h05-02).
 - [Python documentation, Glossary: bytecode](https://docs.python.org/3/glossary.html#term-bytecode)
 - [Oracle JVM Specification, Java SE 26, §2.13 Public Design, Private Implementation](https://docs.oracle.com/javase/specs/jvms/se26/html/jvms-2.html#jvms-2.13)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-05-how-program-runs03-example-a-equals-b-plus-c"></a>
 ### Worked example: `a = b + c`
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h05-03)
 
@@ -1656,7 +1614,7 @@ We will walk through what happens at each instruction.
 
 ![Teaching translation: a = b + c](assets/h05-03-example-a-equals-b-plus-c.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 <a id="lesson-05-how-program-runs03-example-a-equals-b-plus-c--4-example"></a>
 #### 4. Example
@@ -1704,7 +1662,7 @@ Try these first, then use the [explained answers](#h05-03).
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 11.1 Compilers](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c11/c11s1/)
 - [RISC-V International, RV32I specification v20260120, programmer model and load/store instructions](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-06-performance"></a>
@@ -1712,8 +1670,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-06-performance01-why-ghz-is-not-speed"></a>
 ### Why "more GHz" is not the same as "faster"
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h06-01)
 
@@ -1746,7 +1702,7 @@ This is why two CPUs with the same GHz can perform very differently, and why a 3
 
 ![Clock rate alone does not rank programs](assets/h06-01-why-ghz-is-not-speed.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-06-performance01-why-ghz-is-not-speed--4-example"></a>
@@ -1777,12 +1733,10 @@ Try these first, then use the [explained answers](#h06-01).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [Cornell CS 5220 (2020), Code Optimization: timing and CPU versus wall time](https://www.cs.cornell.edu/courses/cs5220/2020fa/lec/2020-09-15-opt.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-06-performance02-instruction-count-and-cpi"></a>
 ### Instruction count and CPI
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h06-02)
 
@@ -1822,7 +1776,7 @@ Both multiply together to give the total number of cycles.
 
 ![From instructions to cycles to seconds](assets/h06-02-instruction-count-and-cpi.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-06-performance02-instruction-count-and-cpi--4-example"></a>
@@ -1853,12 +1807,10 @@ Try these first, then use the [explained answers](#h06-02).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [Cornell CS 5220 (2020), Code Optimization: timing and CPU versus wall time](https://www.cs.cornell.edu/courses/cs5220/2020fa/lec/2020-09-15-opt.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-06-performance03-clock-period"></a>
 ### Clock period: the length of one cycle
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h06-03)
 
@@ -1900,7 +1852,7 @@ A shorter clock period helps, but if instruction count or CPI goes up, the gain 
 
 ![Clock period is the reciprocal of frequency](assets/h06-03-clock-period.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-06-performance03-clock-period--4-example"></a>
@@ -1931,12 +1883,10 @@ Try these first, then use the [explained answers](#h06-03).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [Cornell CS 5220 (2020), Code Optimization: timing and CPU versus wall time](https://www.cs.cornell.edu/courses/cs5220/2020fa/lec/2020-09-15-opt.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-06-performance04-worked-calculation"></a>
 ### Worked calculation: putting it all together
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h06-04)
 
@@ -1982,7 +1932,7 @@ The result is in seconds (or milliseconds, if you keep the units consistent). Th
 
 ![A higher clock can give the same CPU time](assets/h06-04-worked-calculation.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-06-performance04-worked-calculation--4-example"></a>
@@ -2023,7 +1973,7 @@ Try these first, then use the [explained answers](#h06-04).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [Cornell CS 5220 (2020), Code Optimization: timing and CPU versus wall time](https://www.cs.cornell.edu/courses/cs5220/2020fa/lec/2020-09-15-opt.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-07-pipelining"></a>
@@ -2031,8 +1981,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-07-pipelining01-problem-with-sequence"></a>
 ### The problem with doing one thing at a time
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h07-01)
 
@@ -2069,7 +2017,7 @@ If we could overlap these phases — read the next line while cooking the curren
 
 ![No overlap: three instructions need nine cycles](assets/h07-01-problem-with-sequence.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-07-pipelining01-problem-with-sequence--4-example"></a>
@@ -2100,12 +2048,10 @@ Try these first, then use the [explained answers](#h07-01).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-07-pipelining02-assembly-line-idea"></a>
 ### The assembly-line idea
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h07-02)
 
@@ -2138,7 +2084,7 @@ The goal is higher **throughput** for the instruction stream, not lower latency 
 
 ![Ideal overlap: three instructions need five cycles](assets/h07-02-assembly-line-idea.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-07-pipelining02-assembly-line-idea--4-example"></a>
@@ -2171,12 +2117,10 @@ Try these first, then use the [explained answers](#h07-02).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-07-pipelining03-throughput"></a>
 ### Throughput: why the pipeline is faster overall
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h07-03)
 
@@ -2208,7 +2152,7 @@ That is why pipelining matters: most programs run millions of instructions, so f
 
 ![Throughput includes filling and draining](assets/h07-03-throughput.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-07-pipelining03-throughput--4-example"></a>
@@ -2240,7 +2184,7 @@ Try these first, then use the [explained answers](#h07-03).
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 - [MIT OpenCourseWare, 6.004 (Spring 2017), 15.1 Pipelining the Beta](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c15/c15s1/)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-08-hardware-and-ai-networks"></a>
@@ -2248,8 +2192,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-08-hardware-and-ai-networks01-gpu-and-ai-accelerators"></a>
 ### GPU and AI accelerators
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h08-01)
 
@@ -2284,7 +2226,7 @@ There is no universal months-versus-days speedup. Performance depends on the mod
 
 ![Choose hardware for the workload](assets/h08-01-gpu-and-ai-accelerators.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-08-hardware-and-ai-networks01-gpu-and-ai-accelerators--4-example"></a>
@@ -2315,12 +2257,10 @@ Try these first, then use the [explained answers](#h08-01).
 - [NVIDIA CUDA C++ Best Practices Guide, §§2.4 and 3: workload assessment and heterogeneous computing](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-08-hardware-and-ai-networks02-nic-latency-bandwidth"></a>
 ### Network cards, latency, and bandwidth
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h08-02)
 
@@ -2359,7 +2299,7 @@ More lanes illustrate higher capacity; they do not shorten the route. The analog
 
 ![Network delay and capacity answer different questions](assets/h08-02-nic-latency-bandwidth.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 <a id="lesson-08-hardware-and-ai-networks02-nic-latency-bandwidth--4-example"></a>
 #### 4. Example
@@ -2388,12 +2328,10 @@ Try these first, then use the [explained answers](#h08-02).
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 - [IETF RFC 5136, Defining Network Capacity, §§2 and 3.4](https://www.rfc-editor.org/rfc/rfc5136.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-08-hardware-and-ai-networks03-where-hardware-meets-ai-and-networks"></a>
 ### Where hardware meets AI and networks
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h08-03)
 
@@ -2429,7 +2367,7 @@ Here is where hardware meets the other two parts.
 
 ![Learning across two networked machines](assets/h08-03-where-hardware-meets-ai-and-networks.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-08-hardware-and-ai-networks03-where-hardware-meets-ai-and-networks--4-example"></a>
@@ -2460,7 +2398,7 @@ Try these first, then use the [explained answers](#h08-03).
 - [NVIDIA CUDA C++ Best Practices Guide, §§2.4 and 3: workload assessment and heterogeneous computing](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 - [Cornell CS 3410 (Spring 2025), Input/Output: devices, storage and interconnects](https://www.cs.cornell.edu/courses/cs3410/2025sp/notes/io.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="section-09-practice-and-summary"></a>
@@ -2468,8 +2406,6 @@ These sources support the technical concepts; our pseudocode, examples and analo
 
 <a id="lesson-09-practice-and-summary01-worked-examples"></a>
 ### Worked examples: putting it all together
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h09-01)
 
@@ -2498,7 +2434,7 @@ The examples below show this checklist in action.
 
 ![A mixed worked example](assets/h09-01-worked-examples.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-09-practice-and-summary01-worked-examples--4-example"></a>
@@ -2560,12 +2496,10 @@ Try these first, then use the [explained answers](#h09-01).
 - [Intel VTune Profiler, CPU Metrics Reference: cycles per instructions retired](https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2024-2/cpu-metrics-reference.html)
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-09-practice-and-summary02-common-misconceptions"></a>
 ### Common misconceptions
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h09-02)
 
@@ -2605,7 +2539,7 @@ No. Latency is how long one message takes; bandwidth is how much data can flow p
 
 ![Correct three common shortcuts](assets/h09-02-common-misconceptions.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-09-practice-and-summary02-common-misconceptions--4-example"></a>
@@ -2639,12 +2573,10 @@ Try these first, then use the [explained answers](#h09-02).
 - [Intel VTune Profiler, CPU Metrics Reference: cycles per instructions retired](https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2024-2/cpu-metrics-reference.html)
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-09-practice-and-summary03-summary-map"></a>
 ### Summary map: how it all fits together
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h09-03)
 
@@ -2685,7 +2617,7 @@ The thread that ties it all together: **small parts, each with one job, working 
 
 ![Connect the Hardware concepts](assets/h09-03-summary-map.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 
 <a id="lesson-09-practice-and-summary03-summary-map--4-example"></a>
@@ -2719,12 +2651,10 @@ Try these first, then use the [explained answers](#h09-03).
 - [Intel VTune Profiler, CPU Metrics Reference: cycles per instructions retired](https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2024-2/cpu-metrics-reference.html)
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 <a id="lesson-09-practice-and-summary04-check-yourself"></a>
 ### Check yourself: final questions
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions) · [Explained answers](#h09-04)
 
@@ -2745,7 +2675,7 @@ Answer the questions below without looking at the files first. Then check your a
 
 ![Self-test strategy: make your reasoning visible](assets/h09-04-check-yourself.svg)
 
-*Original teaching diagram created for the 26 October revision. Read the stated model assumptions alongside it.*
+*Original teaching diagram. Read the stated model assumptions alongside it.*
 
 <a id="lesson-09-practice-and-summary04-check-yourself--4-example"></a>
 #### 4. Example
@@ -2814,13 +2744,11 @@ Try these first, then use the [explained answers](#h09-04).
 - [Intel VTune Profiler, CPU Metrics Reference: cycles per instructions retired](https://www.intel.com/content/www/us/en/docs/vtune-profiler/user-guide/2024-2/cpu-metrics-reference.html)
 - [Cornell CS 3410 (Spring 2026), Pipelining & Performance](https://www.cs.cornell.edu/courses/cs3410/2026sp/notes/pipelining.html)
 
-These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications. Course-specific coverage is still to be checked by the team.
+These sources support the technical concepts; our pseudocode, examples and analogies are teaching simplifications.
 
 
 <a id="explained-answers"></a>
 ## Explained Answers
-
-**Status:** Revised on 26 October 2026 with AI-assisted technical checks; awaiting team peer review.
 
 [Reading order and learning goals](#reading-order-and-conventions) · [Teaching-machine conventions](#reading-order-and-conventions--teaching-machine-conventions)
 

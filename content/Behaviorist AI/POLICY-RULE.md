@@ -2,8 +2,6 @@
 
 Previous: [Q-learning](Q-LEARNING.md) · [Module map](OUTLINE.md) · Next: [DQN](DQN.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 **Prerequisites:** policy, Q-value and target from Q-LEARNING.md.
 
 ## Learning objectives

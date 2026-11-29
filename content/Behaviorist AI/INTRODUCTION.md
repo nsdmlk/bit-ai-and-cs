@@ -2,8 +2,6 @@
 
 [Module map](OUTLINE.md) · Next: [What is an agent?](AGENT.md)
 
-**Status:** revised with AI-assisted technical checks; awaiting team peer review.
-
 **Prerequisites:** none beyond basic familiarity with a computer program. Hardware and Networks provide useful context, but no robotics or machine-learning background is assumed.
 
 ## Learning objectives

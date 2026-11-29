@@ -40,5 +40,13 @@ separate final content review remains pending below.
 The completed historical review is recorded in [team review record](peer-review-record.md).
 It covers the project architecture and presentation of the work. It does not claim that
 every current chapter, calculation, citation, or exported page has received a separate
-independent content check. The three anchor checks remain explicit tasks in `TASKS.md`;
+independent content check. The three anchor checks remain explicit tasks in `docs/history/stage1/TASKS.md`;
 their result must be recorded only after the reviewer actually completes them.
+
+## Stage 3 automated verification — 28 November 2026
+
+- Automated source validation identified missing robotics GIF references and links to a nonexistent consolidated references file.
+- Missing robotics GIF references were removed or replaced with an evidence-status notice.
+- Broken references to `references.md` in slide documentation were removed.
+- A Markdown project log was added because prior governance documents referred to a missing Markdown source.
+- The remaining work requires attributable human review and final package testing; no human approval is inferred from the automated checks.

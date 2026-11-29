@@ -26,7 +26,6 @@ Markdown Content V1.0.
 - Hardware: `../content/Hardware/`.
 - Networks: `../content/Networks/`.
 - Behaviourist AI: `../content/Behaviorist AI/`.
-- References: `../references.md`.
 
 ## Visual system and editability
 

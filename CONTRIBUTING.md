@@ -6,7 +6,7 @@ the organisation of the project.
 
 ## Before starting
 
-1. Check the relevant task in `project-management/TASKS.md` or create a GitHub Issue.
+1. Check the relevant task in `docs/history/stage1/TASKS.md` (Stage 1 task list) or create a GitHub Issue.
 2. Identify the module and files that will be changed.
 3. Check `CONTENT-OUTLINE.md` so the new material fits the learning sequence.
 4. Assign an owner and, where relevant, a reviewer.
@@ -92,10 +92,10 @@ the resulting claims. AI output does not replace a human teammate's review.
 After completing work, update the appropriate project record with the real date and
 evidence:
 
-- `project-management/TASKS.md` for task status;
+- `docs/history/stage1/TASKS.md` for the earlier task list;
 - `project-management/project-log.md` for verified activities and decisions;
 - `project-management/qa-log.md` for review findings and corrections;
-- `docs/PROJECT-CHANGES.md` for the current structure/content change summary.
+- `docs/history/stage1/PROJECT-CHANGES.md` for the current structure/content change summary.
 
 Only record activities that actually occurred. The repository history and project logs
 should make it possible to understand who contributed, what changed, and how the work
