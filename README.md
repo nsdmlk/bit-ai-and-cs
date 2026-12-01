@@ -64,7 +64,7 @@ Images use relative paths, so open the Markdown from this folder (or any Markdow
 | Resource | Where |
 |---|---|
 | Study Guide (174-page PDF) | Submitted under its own assignment; page ranges are in [docs/RESOURCE-MAP.md](docs/RESOURCE-MAP.md) |
-| Slides | `slides/team_Stage2_PPT_V1.pptx` (included) |
+| Slides | `slides/team_Stage3_FinalPPT.pptx` (included) |
 | Tutorial videos (6 MP4) | Submitted under their own assignment; not in this repository (size). Names and storyboards: [docs/RESOURCE-MAP.md](docs/RESOURCE-MAP.md), `videos/` |
 
 ## Running the supporting tools
